@@ -1,16 +1,109 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# NADA MOHAMMAD | Full Stack Developer
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I'm a Computer Science Engineering student and aspiring Full Stack Developer passionate about building modern, responsive, and user-friendly web applications.
 
-## React Compiler
+I enjoy combining technology, creativity, and problem-solving to create meaningful digital experiences.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌐 Live Portfolio
 
-## Expanding the Oxlint configuration
+[Visit My Portfolio](YOUR_PORTFOLIO_LINK)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 👩🏻‍💻 About Me
+
+- Computer Science Engineering Student
+- Aspiring Full Stack Developer
+- Interested in Web Development, UI/UX Design, and Artificial Intelligence
+- Passionate about learning new technologies and building real-world projects
+
+## 🛠️ Technical Skills
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Database**
+- MongoDB
+- SQLite
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Figma
+- Vite
+
+**Programming Languages**
+- C
+- C++
+- Python
+
+## 🚀 Featured Projects
+
+### 1. AVELOR — Fine Dining Restaurant
+
+A full-stack restaurant management platform featuring an interactive menu, online table reservations, and an administrative dashboard.
+
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- CSS
+
+**Links:**
+- [Live Website](https://avelor-restaurant-website.vercel.app/)
+- [Admin Dashboard](https://avelor-restaurant-website.vercel.app/admin)
+- [GitHub Repository](https://github.com/NadaMohamad-24/AVELOR-Restaurant-Website)
+
+### 2. GLOWÉ — E-commerce Website
+
+A modern e-commerce concept project featuring an elegant storefront and product-focused user experience.
+
+- React.js
+- JavaScript
+- CSS
+
+### 3. Smart Expense Tracker Pro
+
+A desktop application designed to help users manage expenses and track their financial activity.
+
+- Python
+- SQLite
+- CustomTkinter
+
+[GitHub Repository](https://github.com/NadaMohamad-24/Smart-Expense-Tracker-Pro)
+
+### 4. Restaurant Intelligence System
+
+A machine learning project focused on restaurant data analysis, rating prediction, and recommendations.
+
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+
+[GitHub Repository](https://github.com/NadaMohamad-24/Restaurant-ML)
+
+## 🎯 Current Goals
+
+- Improving my Full Stack Development skills
+- Building real-world web applications
+- Exploring AI and Machine Learning
+- Growing as a software developer
+
+## 📬 Connect With Me
+
+- **GitHub:** [NadaMohamad-24](https://github.com/NadaMohamad-24)
+- **Portfolio:** YOUR_PORTFOLIO_LINK
+
+---
+
+*Designed and developed with passion by Nada Mohammad.*
