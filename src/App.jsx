@@ -114,7 +114,9 @@ function App() {
         "Table reservation interface for collecting booking details",
         "Admin dashboard for reviewing reservations and their statuses"
       ],
-      githubUrl: "https://github.com/NadaMohamad-24/AVELOR-Restaurant-Website"
+      githubUrl: "https://github.com/NadaMohamad-24/AVELOR-Restaurant-Website",
+      liveUrl: "https://avelor-restaurant-website.vercel.app/",
+      adminUrl: "https://avelor-restaurant-website.vercel.app/admin"
     },
     {
       number: "02",
@@ -224,10 +226,36 @@ function App() {
 
           <div className="detail-project-actions">
             <p className="showcase-disclaimer">
-              Presented as a project case study with screenshots and implementation details. This project is not hosted as a public live website.
+              {selectedProject.liveUrl
+                ? "This project is deployed and available online."
+                : "Presented as a visual project case study."}
             </p>
+
+            {selectedProject.liveUrl && (
+              <a
+                href={selectedProject.liveUrl}
+                className="primary-btn"
+              >
+                Visit Live Website ↗
+              </a>
+            )}
+
             {selectedProject.githubUrl && (
-              <a href={selectedProject.githubUrl} target="_blank" rel="noreferrer" className="primary-btn">View Source Code ↗</a>
+              <a
+                href={selectedProject.githubUrl}
+                className="secondary-btn"
+              >
+                View Source Code ↗
+              </a>
+            )}
+
+            {selectedProject.adminUrl && (
+              <a
+                href={selectedProject.adminUrl}
+                className="secondary-btn"
+              >
+                Admin Dashboard ↗
+              </a>
             )}
           </div>
         </main>
@@ -520,23 +548,44 @@ function App() {
                 </div>
 
                 <div className="project-actions">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      className="primary-btn"
+                    >
+                      Visit Live Website ↗
+                    </a>
+                  )}
+
                   <button
                     type="button"
-                    className="primary-btn project-details-button"
+                    className="secondary-btn project-details-button"
                     onClick={() => setSelectedProject(project)}
                   >
                     Explore Case Study ↗
                   </button>
+
                   <a
                     href={project.githubUrl}
-                    target="_blank"
-                    rel="noreferrer"
                     className="secondary-btn"
                   >
                     View Source Code ↗
                   </a>
+
+                  {project.adminUrl && (
+                    <a
+                      href={project.adminUrl}
+                      className="secondary-btn"
+                    >
+                      Admin Dashboard ↗
+                    </a>
+                  )}
                 </div>
-                <p className="project-showcase-note">A visual case study with screenshots · Not hosted as a live website</p>
+                <p className="project-showcase-note">
+                  {project.liveUrl
+                    ? "Live website available · Full-stack project · GitHub source code"
+                    : "Visual case study with screenshots"}
+                </p>
               </div>
             </article>
           ))}
