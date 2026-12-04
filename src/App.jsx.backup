@@ -1,0 +1,415 @@
+
+import "./App.css";
+
+function App() {
+  const skills = [
+    {
+      number: "01",
+      title: "Programming",
+      items: ["C", "C++", "Python"]
+    },
+    {
+      number: "02",
+      title: "Frontend Development",
+      items: ["HTML", "CSS", "JavaScript", "React"]
+    },
+    {
+      number: "03",
+      title: "Backend Development",
+      items: ["Node.js", "Express.js", "REST APIs"]
+    },
+    {
+      number: "04",
+      title: "Database",
+      items: ["MongoDB", "SQLite"]
+    },
+    {
+      number: "05",
+      title: "Data Science & Machine Learning",
+      items: ["Pandas", "Scikit-learn", "Matplotlib", "Streamlit"]
+    },
+    {
+      number: "06",
+      title: "Tools & Platforms",
+      items: ["Git", "GitHub", "VS Code", "Jupyter", "Google Colab"]
+    }
+  ];
+
+  const projects = [
+    {
+      number: "01",
+      name: "AVELOR.",
+      category: "FULL STACK WEB DEVELOPMENT",
+      description:
+        "A restaurant management platform featuring an interactive menu, online table reservations and an administrative dashboard.",
+      technologies: [
+        "React",
+        "JavaScript",
+        "CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      image: "/images/avelor-homepage.png",
+      liveUrl: "https://YOUR-AVELOR-LIVE-URL",
+      githubUrl: "YOUR-AVELOR-GITHUB-URL"
+    },
+    {
+      number: "02",
+      name: "GLOWÉ.",
+      category: "E-COMMERCE DEVELOPMENT",
+      description:
+        "A modern skincare online store concept featuring product collections, shopping cart, customer accounts and order management.",
+      technologies: [
+        "React",
+        "JavaScript",
+        "CSS",
+        "Node.js",
+        "MongoDB"
+      ],
+      image: "/images/glowe-homepage.png",
+      liveUrl: "https://YOUR-GLOWE-LIVE-URL",
+      githubUrl: "YOUR-GLOWE-GITHUB-URL"
+    }
+  ];
+
+  return (
+    <div className="portfolio">
+
+      {/* NAVIGATION */}
+
+      <nav className="navbar">
+        <a href="#home" className="logo">NADA</a>
+
+        <div className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+        </div>
+
+        <a href="#contact" className="nav-contact">
+          Let's Talk ↗
+        </a>
+      </nav>
+
+      {/* HERO */}
+
+      <main id="home" className="hero">
+
+        <div className="hero-content">
+
+          <div className="availability">
+            <span className="status-dot"></span>
+            OPEN TO INTERNSHIPS & OPPORTUNITIES
+          </div>
+
+          <p className="intro">HELLO, I'M NADA MOHAMAD</p>
+
+          <h1>
+            Turning ideas into
+            <br />
+            <span>digital experiences.</span>
+          </h1>
+
+          <p className="hero-role">
+            Aspiring Full Stack Developer
+          </p>
+
+          <p className="hero-description">
+            Computer Science Engineering student passionate
+            about software development, problem-solving,
+            and creating meaningful digital products.
+          </p>
+
+          <div className="hero-buttons">
+            <a href="#projects" className="primary-btn">
+              Explore My Work ↗
+            </a>
+
+            <a href="#contact" className="secondary-btn">
+              Get in Touch
+            </a>
+          </div>
+
+          <div className="social-links">
+            <a href="https://github.com/NadaMohamad-24"
+               target="_blank" rel="noreferrer">
+              GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/nada-mohamad-3a069a276"
+               target="_blank" rel="noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+
+        </div>
+
+        <div className="hero-image-area">
+
+          <div className="hero-image-frame">
+            <img
+              src="/images/nada-profile.png"
+              alt="Nada Mohamad"
+              className="profile-image"
+            />
+          </div>
+
+          <div className="image-caption">
+            <span>COMPUTER SCIENCE ENGINEER</span>
+            <span>01 / 01</span>
+          </div>
+
+        </div>
+
+        <a href="#about" className="scroll-indicator">
+          ↓ SCROLL TO EXPLORE
+        </a>
+
+      </main>
+
+      {/* ABOUT */}
+
+      <section id="about" className="section about-section">
+
+        <p className="section-label">01 — ABOUT ME</p>
+
+        <h2>A little about <span>me.</span></h2>
+
+        <div className="about-grid">
+
+          <p className="about-text">
+            I'm Nada, a Computer Science Engineering student
+            at Chandigarh University, India. I'm interested
+            in software development, web technologies, and
+            building practical digital solutions.
+
+            I enjoy learning new technologies and turning
+            ideas into working projects.
+          </p>
+
+          <div className="about-details">
+
+            <div className="detail-item">
+              <span>LOCATION</span>
+              <strong>India</strong>
+            </div>
+
+            <div className="detail-item">
+              <span>UNIVERSITY</span>
+              <strong>Chandigarh University</strong>
+            </div>
+
+            <div className="detail-item">
+              <span>GRADUATION</span>
+              <strong>June 2027</strong>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      {/* SKILLS */}
+
+      <section id="skills" className="section skills-section">
+
+        <p className="section-label">02 — TECHNICAL SKILLS</p>
+
+        <h2>Tools I work <span>with.</span></h2>
+
+        <p className="section-description">
+          Technologies and tools I've worked with through
+          coursework, training and personal projects.
+        </p>
+
+        <div className="skills-grid">
+
+          {skills.map((skill) => (
+            <div className="skill-card" key={skill.number}>
+
+              <span className="skill-number">
+                {skill.number}
+              </span>
+
+              <h3>{skill.title}</h3>
+
+              <div className="skill-tags">
+                {skill.items.map((item) => (
+                  <span key={item}>{item}</span>
+                ))}
+              </div>
+
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* PROJECTS */}
+
+      <section id="projects" className="section projects-section">
+
+        <p className="section-label">03 — SELECTED WORK</p>
+
+        <h2>Things I've <span>built.</span></h2>
+
+        <p className="section-description">
+          A selection of projects showcasing my technical
+          skills, creativity and development journey.
+        </p>
+
+        {projects.map((project) => (
+
+          <article className="project-card" key={project.number}>
+
+            <div className="project-topline">
+              <span>FEATURED PROJECT</span>
+              <span>{project.number} / 02</span>
+            </div>
+
+            <p className="project-category">
+              {project.category}
+            </p>
+
+            <h3 className="project-title">
+              {project.name}
+            </h3>
+
+            <p className="project-description">
+              {project.description}
+            </p>
+
+            <div className="project-tags">
+              {project.technologies.map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+
+            <div className="project-main-image">
+              <img
+                src={project.image}
+                alt={project.name}
+              />
+            </div>
+
+            <div className="project-actions">
+
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="primary-btn"
+              >
+                View Live Project ↗
+              </a>
+
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="secondary-btn"
+              >
+                View Source Code ↗
+              </a>
+
+            </div>
+
+            <div className="project-bottom">
+              <span>DESIGNED & DEVELOPED BY NADA MOHAMAD</span>
+              <span>2026</span>
+            </div>
+
+          </article>
+
+        ))}
+
+      </section>
+
+      {/* EDUCATION */}
+
+      <section id="education" className="section education-section">
+
+        <p className="section-label">04 — EDUCATION</p>
+
+        <h2>My academic <span>journey.</span></h2>
+
+        <div className="education-card">
+
+          <span className="education-date">
+            2023 — 2027
+          </span>
+
+          <div>
+            <h3>Bachelor of Engineering</h3>
+            <p>Computer Science Engineering</p>
+            <p>Chandigarh University, India</p>
+
+            <span className="graduation">
+              Expected Graduation: June 2027
+            </span>
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* CONTACT */}
+
+      <section id="contact" className="section contact-section">
+
+        <p className="section-label">05 — GET IN TOUCH</p>
+
+        <h2>Let's create something <span>great.</span></h2>
+
+        <p className="contact-description">
+          I'm interested in connecting with companies,
+          developers and teams working on exciting
+          technology projects.
+        </p>
+
+        <div className="contact-links">
+
+          <a
+            href="https://wa.me/916239474841"
+            target="_blank"
+            rel="noreferrer"
+          >
+            WhatsApp ↗
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/nada-mohamad-3a069a276"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+
+          <a
+            href="https://github.com/NadaMohamad-24"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub ↗
+          </a>
+
+        </div>
+
+      </section>
+
+      {/* FOOTER */}
+
+      <footer className="footer">
+        <p>© 2026 NADA MOHAMAD. ALL RIGHTS RESERVED.</p>
+        <p>DESIGNED & DEVELOPED WITH CARE.</p>
+      </footer>
+
+    </div>
+  );
+}
+
+export default App;
