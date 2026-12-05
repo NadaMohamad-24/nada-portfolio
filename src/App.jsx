@@ -244,6 +244,8 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
               <a
                 href={selectedProject.githubUrl}
                 className="secondary-btn"
+                target="_blank"
+                rel="noreferrer"
               >
                 View Source Code ↗
               </a>
@@ -568,6 +570,8 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
                   <a
                     href={project.githubUrl}
                     className="secondary-btn"
+                    target="_blank"
+                    rel="noreferrer"
                   >
                     View Source Code ↗
                   </a>
