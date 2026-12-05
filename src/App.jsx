@@ -144,9 +144,11 @@ function App() {
         "Admin dashboard concept for reviewing customer orders",
         "Order-tracking screen showing the order progress"
       ],
-githubUrl: "https://github.com/NadaMohamad-24/glowe-skincare-store-",
+githubUrl: "https://github.com/NadaMohamad-24/glowe-skincare-store",
 liveUrl: "https://glowe-skincare-store.vercel.app/",
-adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
+adminUrl: "https://glowe-skincare-store.vercel.app/admin"
+    }
+  ];
 
   if (selectedProject) {
     return (
@@ -246,7 +248,7 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
                 className="secondary-btn"
                 target="_blank"
                 rel="noreferrer"
-              >
+                >
                 View Source Code ↗
               </a>
             )}
@@ -255,6 +257,8 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
               <a
                 href={selectedProject.adminUrl}
                 className="secondary-btn"
+                target="_blank"
+                rel="noreferrer"
               >
                 Admin Dashboard ↗
               </a>
@@ -580,6 +584,8 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin",}];
                     <a
                       href={project.adminUrl}
                       className="secondary-btn"
+                      target="_blank"
+                      rel="noreferrer"
                     >
                       Admin Dashboard ↗
                     </a>
