@@ -18,4 +18,4 @@ A modern skincare e-commerce platform featuring a product catalogue, shopping ca
 
 - 🌐 [Live Website](https://glowe-skincare-store.vercel.app/)
 - 🔐 [Admin Dashboard](https://glowe-skincare-store.vercel.app/admin)
-- 💻 [GitHub Repository](https://github.com/NadaMohamad-24/glow-skincare-store)
+- 💻 [GitHub Repository](https://github.com/NadaMohamad-24/glow-skincare-store-)
