@@ -1,4 +1,3 @@
-
 # NADA MOHAMMAD | Full Stack Developer
 
 Welcome to my personal portfolio!
@@ -9,7 +8,7 @@ I enjoy combining technology, creativity, and problem-solving to create meaningf
 
 ## 🌐 Live Portfolio
 
-**[Visit My Portfolio](https://nada-portfolio-brown.vercel.app)**
+**[Visit My Portfolio](https://nada-portfolio-brown.vercel.app/)**
 
 ## 👩🏻‍💻 About Me
 
@@ -25,6 +24,7 @@ I enjoy combining technology, creativity, and problem-solving to create meaningf
 - CSS3
 - JavaScript
 - React.js
+- Vite
 
 ### Backend
 - Node.js
@@ -33,6 +33,7 @@ I enjoy combining technology, creativity, and problem-solving to create meaningf
 
 ### Database
 - MongoDB
+- MongoDB Atlas
 - SQLite
 
 ### Programming Languages
@@ -44,7 +45,6 @@ I enjoy combining technology, creativity, and problem-solving to create meaningf
 - Git & GitHub
 - VS Code
 - Figma
-- Vite
 - Streamlit
 - Jupyter Notebook
 
@@ -52,7 +52,7 @@ I enjoy combining technology, creativity, and problem-solving to create meaningf
 
 ### 1. AVELOR — Fine Dining Restaurant
 
-A full-stack restaurant management platform featuring an interactive menu, online table reservations, reservation management, and an administrative dashboard.
+A full-stack restaurant management platform featuring an interactive menu, online table reservations, reservation management, and a secure administrative dashboard.
 
 **Technologies:** React.js, JavaScript, CSS, Node.js, Express.js, MongoDB.
 
@@ -60,11 +60,15 @@ A full-stack restaurant management platform featuring an interactive menu, onlin
 - 🔐 [Admin Dashboard](https://avelor-restaurant-website.vercel.app/admin)
 - 💻 [GitHub Repository](https://github.com/NadaMohamad-24/AVELOR-Restaurant-Website)
 
-### 2. GLOWÉ — E-commerce Website
+### 2. GLOWÉ — Full-Stack Skincare E-Commerce Store
 
-A modern e-commerce concept featuring an elegant storefront and product-focused user experience.
+A full-stack skincare e-commerce application featuring a modern storefront, dynamic product catalogue, shopping cart, demo checkout, order tracking, and a protected admin dashboard for product and order management.
 
-**Technologies:** React.js, JavaScript, CSS.
+**Technologies:** React.js, JavaScript, Vite, CSS, Node.js, Express.js, MongoDB Atlas, Mongoose, JWT.
+
+- 🌐 [Live Website](https://glowe-skincare-store.vercel.app/)
+- 🔐 [Admin Dashboard](https://glowe-skincare-store.vercel.app/admin)
+- 💻 [GitHub Repository](https://github.com/NadaMohamad-24/glowe-skincare-store-)
 
 ### 3. Smart Expense Tracker Pro
 
@@ -92,7 +96,7 @@ A machine learning project focused on restaurant data analysis, rating predictio
 ## 📬 Connect With Me
 
 - **GitHub:** [NadaMohamad-24](https://github.com/NadaMohamad-24)
-- **Portfolio:** [nada-portfolio-brown.vercel.app](https://nada-portfolio-brown.vercel.app)
+- **Portfolio:** [nada-portfolio-brown.vercel.app](https://nada-portfolio-brown.vercel.app/)
 
 ---
 
