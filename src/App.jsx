@@ -246,7 +246,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
               <a
                 href={selectedProject.githubUrl}
                 className="secondary-btn"
-                target="_blank"
                 rel="noreferrer"
                 >
                 View Source Code ↗
@@ -257,7 +256,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
               <a
                 href={selectedProject.adminUrl}
                 className="secondary-btn"
-                target="_blank"
                 rel="noreferrer"
               >
                 Admin Dashboard ↗
@@ -388,7 +386,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
           <div className="social-links">
             <a
               href="https://github.com/NadaMohamad-24"
-              target="_blank"
               rel="noreferrer"
             >
               GitHub ↗
@@ -396,7 +393,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
 
             <a
               href="https://www.linkedin.com/in/nada-mohamad-3a069a276"
-              target="_blank"
               rel="noreferrer"
             >
               LinkedIn ↗
@@ -404,7 +400,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
 
             <a
               href="https://www.instagram.com/nada_web_studio?avpt=MTE4eXN6a3R6bG5nZw=="
-              target="_blank"
               rel="noreferrer"
             >
               Instagram ↗
@@ -574,7 +569,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
                   <a
                     href={project.githubUrl}
                     className="secondary-btn"
-                    target="_blank"
                     rel="noreferrer"
                   >
                     View Source Code ↗
@@ -584,7 +578,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
                     <a
                       href={project.adminUrl}
                       className="secondary-btn"
-                      target="_blank"
                       rel="noreferrer"
                     >
                       Admin Dashboard ↗
@@ -640,7 +633,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
         <div className="contact-links">
           <a
             href="https://wa.me/916239474841"
-            target="_blank"
             rel="noreferrer"
           >
             WhatsApp ↗
@@ -648,7 +640,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
 
           <a
             href="https://www.linkedin.com/in/nada-mohamad-3a069a276"
-            target="_blank"
             rel="noreferrer"
           >
             LinkedIn ↗
@@ -656,7 +647,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
 
           <a
             href="https://github.com/NadaMohamad-24"
-            target="_blank"
             rel="noreferrer"
           >
             GitHub ↗
@@ -664,7 +654,6 @@ adminUrl: "https://glowe-skincare-store.vercel.app/admin"
 
           <a
             href="https://www.instagram.com/nada_web_studio?avpt=MTE4eXN6a3R6bG5nZw=="
-            target="_blank"
             rel="noreferrer"
             className="instagram-contact"
           >
