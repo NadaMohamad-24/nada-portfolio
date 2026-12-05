@@ -144,8 +144,8 @@ function App() {
         "Admin dashboard concept for reviewing customer orders",
         "Order-tracking screen showing the order progress"
       ],
-      githubUrl: "https://github.com/NadaMohamad-24/glowe-skincare-store-"
-    }
+githubUrl: "https://github.com/NadaMohamad-24/glowe-skincare-store",
+liveUrl: "https://glowe-skincare-store.vercel.app/"    }
   ];
 
   if (selectedProject) {
