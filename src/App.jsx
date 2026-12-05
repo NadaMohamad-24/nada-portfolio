@@ -147,8 +147,7 @@ function App() {
 githubUrl: "https://github.com/NadaMohamad-24/glowe-skincare-store",
 liveUrl: "https://glowe-skincare-store.vercel.app/",
 adminUrl: "https://glowe-skincare-store.vercel.app/admin",
-    }
-  ];
+}];
 
   if (selectedProject) {
     return (
